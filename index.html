@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-black">
+
+    <div class="flex justify-center items-center mt-5">
+        <img src="./gif-poke.gif.png" alt="pokemon gif">
+    </div>
+
+    <div class="flex justify-center mt-10 gap-5">
+        <input type="text" id="pokeId" placeholder="Search Id" class="bg-white rounded-lg text-center">
+        <input type="text" id="pokeName" placeholder="Search Name" class="bg-white rounded-lg text-center">
+        <input type="text" id="pokeType" placeholder="Search Type" class="bg-white rounded-lg text-center">
+        <input type="text" id="pokeMove" placeholder="Search Weakness" class="bg-white rounded-lg text-center">
+        <button id="fetchBtn" class="bg-green-500 text-white w-[211px] h-[38px] rounded-lg">Search</button>
+    </div>
+
+    <div id="container" class="max-w-7xl mx-auto"></div>
+
+    <div id="modal" class="hidden fixed inset-0 bg-black/70 justify-center items-center">
+        <div class="bg-yellow-300 rounded-lg p-6 w-[350px] relative">
+            <button id="closeBtn" class="absolute top-2 right-2 text-red-600 text-xl font-bold">X</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script type="module" src="gh.js"></script>
+</body>
+
+</html>
